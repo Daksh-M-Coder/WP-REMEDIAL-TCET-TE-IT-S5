@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 1 - Student Registration Form | TE-IT-A-66</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="top-banner">
+      <div class="badge">TE IT | Semester V | Practical Task 1</div>
+      <h1>Student Registration Portal</h1>
+      <p>Academic Year 2026–27 &bull; Department of Information Technology</p>
+    </header>
+
+    <main class="form-card">
+      <div class="card-header">
+        <h2>New Student Enrollment</h2>
+        <span class="status-pill">HTML5 &amp; CSS3</span>
+      </div>
+
+      <form action="#" method="post" class="reg-form">
+        <div class="form-grid">
+          <!-- Student Name -->
+          <div class="form-group full-width">
+            <label for="studentName">Student Full Name <span class="req">*</span></label>
+            <input type="text" id="studentName" name="studentName" placeholder="e.g., Maurya Daksh R" required />
+          </div>
+
+          <!-- Roll Number -->
+          <div class="form-group">
+            <label for="rollNo">Roll Number <span class="req">*</span></label>
+            <input type="number" id="rollNo" name="rollNo" min="1" max="200" placeholder="e.g., 66" required />
+          </div>
+
+          <!-- Date of Birth -->
+          <div class="form-group">
+            <label for="dob">Date of Birth <span class="req">*</span></label>
+            <input type="date" id="dob" name="dob" required />
+          </div>
+
+          <!-- Email ID -->
+          <div class="form-group">
+            <label for="email">Email ID <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="daksh.maurya66@college.edu.in" required />
+          </div>
+
+          <!-- Contact Number -->
+          <div class="form-group">
+            <label for="contact">Contact Number <span class="req">*</span></label>
+            <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required />
+          </div>
+
+          <!-- Department -->
+          <div class="form-group">
+            <label for="department">Department <span class="req">*</span></label>
+            <select id="department" name="department" required>
+              <option value="" disabled selected>-- Select Department --</option>
+              <option value="IT">Information Technology (IT)</option>
+              <option value="CS">Computer Engineering (CS)</option>
+              <option value="AIDS">AI &amp; Data Science (AI&amp;DS)</option>
+              <option value="EXTC">Electronics &amp; Telecommunication (EXTC)</option>
+            </select>
+          </div>
+
+          <!-- Gender -->
+          <div class="form-group">
+            <label>Gender <span class="req">*</span></label>
+            <div class="radio-group">
+              <label class="radio-item">
+                <input type="radio" name="gender" value="Male" required /> Male
+              </label>
+              <label class="radio-item">
+                <input type="radio" name="gender" value="Female" /> Female
+              </label>
+              <label class="radio-item">
+                <input type="radio" name="gender" value="Other" /> Other
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <button type="reset" class="btn btn-reset">Reset Form</button>
+          <button type="submit" class="btn btn-submit">Submit Registration</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      Prepared by: <strong>Maurya Daksh R</strong> (Roll No: 66 | TE-IT-A)
+    </footer>
+  </div>
+</body>
+</html>
