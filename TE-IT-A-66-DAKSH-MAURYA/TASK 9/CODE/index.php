@@ -149,7 +149,7 @@ $result = $conn->query("SELECT * FROM students ORDER BY roll_no ASC");
               $depts = ["Information Technology", "Computer Engineering", "AI & Data Science", "EXTC"];
               foreach ($depts as $d) {
                   $sel = ($editData["department"] === $d) ? "selected" : "";
-                  echo "<option value="" . htmlspecialchars($d) . "" $sel>" . htmlspecialchars($d) . "</option>";
+                  echo '<option value="' . htmlspecialchars($d) . '" ' . $sel . '>' . htmlspecialchars($d) . '</option>';
               }
               ?>
             </select>
