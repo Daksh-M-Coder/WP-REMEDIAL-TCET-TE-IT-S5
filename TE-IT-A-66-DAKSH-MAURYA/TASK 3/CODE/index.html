@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 3 - JavaScript Calculator | TE-IT-A-66</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calc-wrapper">
+    <header class="calc-header">
+      <span class="tag">Task 3 &bull; JavaScript</span>
+      <h1>Arithmetic Calculator</h1>
+      <p>Addition, Subtraction, Multiplication, Division &amp; Modulus</p>
+    </header>
+
+    <main class="calc-card">
+      <!-- Display Screen -->
+      <div class="display-panel">
+        <div id="expressionDisplay" class="expression">Ready</div>
+        <div id="resultDisplay" class="result">0</div>
+      </div>
+
+      <!-- Direct Input Mode + Keypad Mode -->
+      <div class="quick-inputs">
+        <input type="number" id="num1" placeholder="First Number (A)" step="any" />
+        <input type="number" id="num2" placeholder="Second Number (B)" step="any" />
+      </div>
+
+      <div class="op-grid">
+        <button class="btn op-btn" onclick="calculate('add')">+ Add</button>
+        <button class="btn op-btn" onclick="calculate('sub')">&minus; Subtract</button>
+        <button class="btn op-btn" onclick="calculate('mul')">&times; Multiply</button>
+        <button class="btn op-btn" onclick="calculate('div')">&divide; Divide</button>
+        <button class="btn mod-btn" onclick="calculate('mod')">% Modulus</button>
+        <button class="btn clear-btn" onclick="clearCalc()">C Clear</button>
+      </div>
+
+      <div class="history-box">
+        <div class="history-header">
+          <span>Recent Calculations</span>
+          <button class="link-btn" onclick="clearHistory()">Clear Log</button>
+        </div>
+        <ul id="historyList" class="history-list">
+          <li class="empty-msg">No operations performed yet.</li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Maurya Daksh R &bull; Roll No. 66 &bull; TE-IT-A
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
