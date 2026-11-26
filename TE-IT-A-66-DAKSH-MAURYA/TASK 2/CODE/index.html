@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 2 - Responsive Student Profile | Maurya Daksh R</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header & Navigation Menu -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>TE-IT Portfolio</span>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills &amp; Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Student Profile Section with Image -->
+    <section id="profile" class="card profile-hero">
+      <div class="avatar-box">
+        <!-- Self-contained crisp SVG student avatar in White/Blue/Green -->
+        <svg viewBox="0 0 160 160" width="140" height="140" role="img" aria-label="Student Profile Avatar">
+          <circle cx="80" cy="80" r="76" fill="#eff6ff" stroke="#1d4ed8" stroke-width="4" />
+          <circle cx="80" cy="60" r="28" fill="#2563eb" />
+          <path d="M32 138 C32 106, 128 106, 128 138" fill="#16a34a" />
+          <text x="80" y="66" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold" font-family="Segoe UI, sans-serif">DM</text>
+        </svg>
+        <span class="roll-badge">Roll No: 66</span>
+      </div>
+
+      <div class="profile-info">
+        <span class="dept-tag">Third Year &bull; Information Technology (Div A)</span>
+        <h1>Maurya Daksh R</h1>
+        <p class="bio">
+          Aspiring Full-Stack Web Developer and Third Year IT Engineering student passionate about building clean, accessible web applications, REST APIs, and database-driven systems.
+        </p>
+        <div class="quick-meta">
+          <div class="meta-item"><strong>Class:</strong> TE-IT-A</div>
+          <div class="meta-item"><strong>Semester:</strong> V</div>
+          <div class="meta-item"><strong>Email:</strong> daksh.maurya66@college.edu.in</div>
+          <div class="meta-item"><strong>Location:</strong> Navi Mumbai, Maharashtra</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Educational Details -->
+    <section id="education" class="card">
+      <h2 class="section-title">Educational Details</h2>
+      <div class="edu-grid">
+        <article class="edu-box">
+          <span class="year-pill">2024 – Present</span>
+          <h3>B.E. in Information Technology</h3>
+          <p class="inst">University of Mumbai (TE IT – Semester V)</p>
+          <p class="score">Current CGPA: <strong>8.75 / 10</strong></p>
+        </article>
+
+        <article class="edu-box">
+          <span class="year-pill">2022 – 2024</span>
+          <h3>Higher Secondary Certificate (HSC - Science)</h3>
+          <p class="inst">Maharashtra State Board</p>
+          <p class="score">Aggregate: <strong>84.60%</strong></p>
+        </article>
+
+        <article class="edu-box">
+          <span class="year-pill">2022</span>
+          <h3>Secondary School Certificate (SSC)</h3>
+          <p class="inst">Maharashtra State Board</p>
+          <p class="score">Aggregate: <strong>91.20%</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills & Achievements (2-Column Grid) -->
+    <section id="skills" class="two-col-grid">
+      <div class="card">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skill-list">
+          <div class="skill-row">
+            <div class="skill-label"><span>HTML5 &amp; CSS3 (Flexbox / Grid)</span><span>95%</span></div>
+            <div class="progress-bar"><div class="progress-fill blue" style="width: 95%;"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>JavaScript (ES6+ &amp; DOM)</span><span>88%</span></div>
+            <div class="progress-bar"><div class="progress-fill green" style="width: 88%;"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>React.js &amp; Node.js</span><span>82%</span></div>
+            <div class="progress-bar"><div class="progress-fill blue" style="width: 82%;"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>PHP &amp; MySQL Database</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress-fill green" style="width: 85%;"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Achievements &amp; Certifications</h2>
+        <ul class="achievement-list">
+          <li>
+            <span class="check-icon">&#10003;</span>
+            <div>
+              <strong>Smart India Hackathon (Internal Round)</strong>
+              <p>Top 5 finalist team for building a Student Attendance &amp; Analytics Portal.</p>
+            </div>
+          </li>
+          <li>
+            <span class="check-icon">&#10003;</span>
+            <div>
+              <strong>Responsive Web Design Certification</strong>
+              <p>Completed 300-hour practical coursework on Flexbox, CSS Grid, and Accessibility.</p>
+            </div>
+          </li>
+          <li>
+            <span class="check-icon">&#10003;</span>
+            <div>
+              <strong>CSI Student Chapter Technical Coordinator</strong>
+              <p>Organized hands-on Web Programming workshops for Second Year IT students.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 <strong>Maurya Daksh R</strong> (Roll No. 66 &bull; TE-IT-A). All Rights Reserved.</p>
+      <p class="footer-sub">Web Programming Practical &bull; Task 2</p>
+    </div>
+  </footer>
+</body>
+</html>
