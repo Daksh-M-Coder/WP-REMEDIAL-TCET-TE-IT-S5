@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 5 - JS Form Validation | TE-IT-A-66</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="val-wrapper">
+    <header class="val-header">
+      <span class="badge">Task 5 &bull; JavaScript Client-Side Validation</span>
+      <h1>Student Account Registration</h1>
+      <p>Mandatory Fields, Email Format, 10-Digit Contact &amp; Password Strength Validation</p>
+    </header>
+
+    <main class="val-card">
+      <!-- Global Status Banner -->
+      <div id="statusBanner" class="status-banner hidden" role="alert"></div>
+
+      <form id="regValidationForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Student Full Name <span class="req">*</span></label>
+          <input type="text" id="fullName" placeholder="e.g., Maurya Daksh R" />
+          <small class="error-text" id="nameError"></small>
+        </div>
+
+        <div class="row-2">
+          <div class="form-group">
+            <label for="rollNumber">Roll Number <span class="req">*</span></label>
+            <input type="text" id="rollNumber" placeholder="e.g., 66" />
+            <small class="error-text" id="rollError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="contactNumber">Contact Number <span class="req">*</span></label>
+            <input type="text" id="contactNumber" placeholder="e.g., 9876543210" maxlength="10" />
+            <small class="error-text" id="contactError"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="emailId">Email Address <span class="req">*</span></label>
+          <input type="email" id="emailId" placeholder="e.g., daksh.maurya66@college.edu.in" />
+          <small class="error-text" id="emailError"></small>
+        </div>
+
+        <div class="row-2">
+          <div class="form-group">
+            <label for="password">Password (Min 8 chars) <span class="req">*</span></label>
+            <input type="password" id="password" placeholder="Enter strong password" />
+            <small class="error-text" id="passwordError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password <span class="req">*</span></label>
+            <input type="password" id="confirmPassword" placeholder="Re-enter password" />
+            <small class="error-text" id="confirmError"></small>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="resetBtn" class="btn btn-secondary">Clear Form</button>
+          <button type="submit" class="btn btn-primary">Validate &amp; Register</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      Maurya Daksh R &bull; Roll No. 66 &bull; TE-IT-A
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
