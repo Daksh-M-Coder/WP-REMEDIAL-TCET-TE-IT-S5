@@ -1,0 +1,28 @@
+TE-IT-A-66-DAKSH-MAURYA/
+├── TASK 1/
+│   ├── CODE/          # HTML5 & CSS3 Student Registration Form
+│   └── PRINT OUT/     # (Empty, ready for your screenshots/outputs)
+├── TASK 2/
+│   ├── CODE/          # Responsive Student Profile Webpage (Flexbox/Grid + Media Queries)
+│   └── PRINT OUT/     # (Empty)
+├── TASK 3/
+│   ├── CODE/          # JavaScript Calculator (+, -, *, /, %)
+│   └── PRINT OUT/     # (Empty)
+├── TASK 4/
+│   ├── CODE/          # JavaScript DOM To-Do List (Add, Display, Update, Complete, Delete)
+│   └── PRINT OUT/     # (Empty)
+├── TASK 5/
+│   ├── CODE/          # JavaScript Form Validation (Mandatory, Email, Phone, Password)
+│   └── PRINT OUT/     # (Empty)
+├── TASK 6/
+│   ├── CODE/          # React.js Student Profile App (Header, StudentDetails, Skills, Footer via Props)
+│   └── PRINT OUT/     # (Empty)
+├── TASK 7/
+│   ├── CODE/          # React.js Attendance Counter (useState & useEffect hooks)
+│   └── PRINT OUT/     # (Empty)
+├── TASK 8/
+│   ├── CODE/          # Node.js & Express.js REST API (GET, GET/:id, POST, PUT, DELETE) + Postman guide
+│   └── PRINT OUT/     # (Empty)
+└── TASK 9/
+    ├── CODE/          # PHP & MySQL Student Management System (CRUD + student_db SQL schema)
+    └── PRINT OUT/     # (Empty)
