@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 4 - DOM To-Do List | TE-IT-A-66</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="todo-wrapper">
+    <header class="todo-header">
+      <div class="header-top">
+        <span class="pill">Task 4 &bull; JavaScript DOM Manipulation</span>
+        <span id="taskStats" class="stats-pill">0 / 0 Completed</span>
+      </div>
+      <h1>Student Task Planner</h1>
+      <p>Add, Display, Edit/Update, Mark Completed, and Delete Tasks</p>
+    </header>
+
+    <main class="todo-card">
+      <!-- Add Task Form -->
+      <form id="todoForm" class="add-row">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Enter a new practical or study task..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn btn-add">+ Add Task</button>
+      </form>
+
+      <!-- Filter Tabs -->
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-filter="all">All Tasks</button>
+        <button type="button" class="filter-btn" data-filter="pending">Pending</button>
+        <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <!-- Task List Container -->
+      <ul id="taskList" class="task-list"></ul>
+    </main>
+
+    <footer class="footer">
+      Maurya Daksh R &bull; Roll No. 66 &bull; TE-IT-A
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
