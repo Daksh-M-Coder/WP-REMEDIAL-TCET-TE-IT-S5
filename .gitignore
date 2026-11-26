@@ -1,0 +1,7 @@
+# Variant student folders (excluded from repo)
+TE-IT-A-63-KOTHARI-AADARSH-S/
+TE-IT-A-62-ADITI-KOSTA/
+
+# Dependencies & lock/temp files
+node_modules/
+~$*
